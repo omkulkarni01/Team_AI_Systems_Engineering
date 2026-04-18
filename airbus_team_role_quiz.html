@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Airbus Team Role Quiz</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #121a33;
+      --muted: #9fb0d0;
+      --text: #eef3ff;
+      --accent: #4ea1ff;
+      --accent2: #7cdbb5;
+      --danger: #ff7b7b;
+      --line: rgba(255,255,255,.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: Inter, Arial, sans-serif; background: linear-gradient(180deg, #08101f, #11182f);
+      color: var(--text); min-height: 100vh;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 32px 18px 60px; }
+    .hero, .card { background: rgba(18,26,51,.92); border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 20px 50px rgba(0,0,0,.25); }
+    .hero { padding: 28px; margin-bottom: 18px; }
+    h1 { margin: 0 0 10px; font-size: clamp(28px, 4vw, 44px); }
+    p { color: var(--muted); line-height: 1.6; }
+    .grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 18px; }
+    .card { padding: 22px; }
+    .qtitle { font-size: 1.05rem; margin-bottom: 14px; }
+    .opt { display: block; width: 100%; text-align: left; background: #0f1730; color: var(--text); border: 1px solid var(--line); padding: 14px 14px; border-radius: 12px; margin: 10px 0; cursor: pointer; transition: .2s; }
+    .opt:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .opt.selected { border-color: var(--accent2); background: rgba(124,219,181,.12); }
+    .row { display:flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+    button.primary, button.secondary { border: 0; border-radius: 12px; padding: 12px 18px; font-weight: 700; cursor: pointer; }
+    button.primary { background: var(--accent); color: #04101d; }
+    button.secondary { background: #263251; color: var(--text); }
+    .hidden { display: none; }
+    .barwrap { display: grid; gap: 10px; margin-top: 14px; }
+    .barrow { display: grid; grid-template-columns: 140px 1fr 52px; gap: 10px; align-items: center; }
+    .bar { height: 14px; background: #0f1730; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+    .fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--accent), var(--accent2)); }
+    .muted { color: var(--muted); }
+    .result { font-size: 1.1rem; }
+    .badge { display:inline-block; margin-left: 8px; padding: 4px 10px; border-radius: 999px; background: rgba(78,161,255,.14); color: #b9d9ff; border: 1px solid rgba(78,161,255,.25); }
+    @media (max-width: 800px){ .grid { grid-template-columns: 1fr; } .barrow { grid-template-columns: 110px 1fr 42px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1>Airbus AI Team Role Quiz</h1>
+      <p>Answer 15 questions to discover your best-fit role in an AI systems engineering challenge team: Researcher, Visionary, Storyteller, Challenger, or Catalyst.</p>
+    </section>
+
+    <div class="grid">
+      <section class="card">
+        <div id="quiz"></div>
+        <div class="row">
+          <button class="secondary" id="prevBtn">Previous</button>
+          <button class="primary" id="nextBtn">Next</button>
+          <button class="primary hidden" id="finishBtn">See Result</button>
+        </div>
+      </section>
+
+      <aside class="card">
+        <h2>How scoring works</h2>
+        <p>Each option maps to one role. The quiz counts your answers and then estimates trait strengths such as Analytical, Big-picture, Communication, Critical, and Facilitation.</p>
+        <p class="muted">Primary role = highest count. Secondary role = second highest count.</p>
+      </aside>
+    </div>
+
+    <section class="card hidden" id="resultCard">
+      <h2>Your result</h2>
+      <p class="result">Best fit: <strong id="bestRole"></strong> <span class="badge" id="bestPct"></span></p>
+      <p class="muted">Secondary fit: <strong id="secondRole"></strong></p>
+      <h3>Trait profile</h3>
+      <div class="barwrap" id="bars"></div>
+      <div class="row" style="margin-top:18px;">
+        <button class="secondary" onclick="location.reload()">Retake quiz</button>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const roles = ["Researcher", "Visionary", "Storyteller", "Challenger", "Catalyst"];
+    const traits = ["Analytical", "Big-picture", "Communication", "Critical", "Facilitation"];
+    const weight = {
+      Researcher: { Analytical: 5, "Big-picture": 2, Communication: 2, Critical: 4, Facilitation: 1 },
+      Visionary: { Analytical: 3, "Big-picture": 5, Communication: 3, Critical: 3, Facilitation: 2 },
+      Storyteller: { Analytical: 2, "Big-picture": 3, Communication: 5, Critical: 2, Facilitation: 3 },
+      Challenger: { Analytical: 4, "Big-picture": 3, Communication: 3, Critical: 5, Facilitation: 1 },
+      Catalyst: { Analytical: 3, "Big-picture": 4, Communication: 4, Critical: 3, Facilitation: 5 }
+    };
+    const questions = [
+      ["Faced with an open challenge brief, what is your first instinct?", ["Dig into data and prior analyses.", "Clarify the big outcome and solution direction.", "Think about how to explain the opportunity.", "List risks and gotchas that could sink ideas.", "Get people together and assign first steps."]],
+      ["When the team disagrees on priority, you usually:", ["Pull evidence and compare options.", "Reframe around the long-term vision.", "Summarize views so people feel heard.", "Challenge hidden assumptions.", "Facilitate a decision and commit."]],
+      ["How do you contribute in technical design sessions?", ["Deep-dive into model choices and validation.", "Connect decisions to roadmap.", "Turn diagrams into clear visuals.", "Probe edge cases and safety implications.", "Keep discussion focused and moving."]],
+      ["Under time pressure before a review, you are most likely to:", ["Run one more critical test.", "Check we still solve the right problem.", "Refine the story and slides.", "Stress-test the proposal.", "Coordinate tasks and remove blockers."]],
+      ["With domain experts, your natural tendency is to:", ["Translate inputs into features or constraints.", "Explore strategic opportunities.", "Turn jargon into shared language.", "Test assumptions and risks.", "Ensure feedback fits the team cadence."]],
+      ["When an idea is exciting but constraints look shaky, you:", ["Investigate data sources and feasibility.", "Ask whether it still moves the program forward.", "Position the idea clearly with limits.", "Look for ways it could fail.", "Help decide whether to pursue or pivot."]],
+      ["What type of work energizes you most?", ["Analyzing results and writing notes.", "Visioning future capabilities.", "Crafting narratives and visuals.", "Debating and improving ideas.", "Orchestrating people and workflows."]],
+      ["In team conflict, your default contribution is to:", ["Bring objective data.", "Remind everyone of the shared vision.", "Rephrase positions to reduce tension.", "Point out logic gaps.", "Facilitate a fair conversation."]],
+      ["How do you feel about presenting to a mixed audience?", ["Support with analysis and Q&A.", "Focus on the big why.", "Own the presentation.", "Ask pointed questions back.", "Organize who covers what."]],
+      ["When the team has a first prototype, you focus on:", ["Validating performance and errors.", "Checking if it addresses the use case.", "Shaping the demo narrative.", "Challenging deployment assumptions.", "Planning iterations and feedback loops."]],
+      ["What bothers you most in a project?", ["Decisions without evidence.", "Losing sight of the goal.", "Poor communication.", "Unchallenged groupthink.", "Blockers and unclear responsibilities."]],
+      ["People come to you when they need:", ["Data analysis and technical investigation.", "Direction and priorities.", "Help explaining something complex.", "A critical review.", "Help unblocking work."]],
+      ["How do you read a long technical document?", ["Annotate data and edge conditions.", "Skim for strategy implications.", "Extract points to brief others.", "Look for inconsistencies and risk areas.", "Focus on action items and owners."]],
+      ["In a retrospective, your main contribution is to:", ["Review technical rigor and propose improvements.", "Reflect on whether we moved toward the vision.", "Capture learnings and communicate them.", "Highlight root causes and fixes.", "Facilitate and convert insights into action."]],
+      ["If you had to pick one sentence that fits you, it would be:", ["I trust evidence more than opinions.", "I keep us oriented to the right problem.", "I make complex things understandable.", "I improve ideas by challenging them.", "I keep the team moving and unblocked."]]
+    ];
+    const quizEl = document.getElementById('quiz');
+    const resultCard = document.getElementById('resultCard');
+    const bestRole = document.getElementById('bestRole');
+    const bestPct = document.getElementById('bestPct');
+    const secondRole = document.getElementById('secondRole');
+    const bars = document.getElementById('bars');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const finishBtn = document.getElementById('finishBtn');
+    let idx = 0;
+    const answers = Array(questions.length).fill(null);
+    function render(){
+      const q = questions[idx];
+      const selected = answers[idx];
+      quizEl.innerHTML = `<div class='qtitle'><strong>Q${idx+1}.</strong> ${q[0]}</div>` + q[1].map((t,i)=>`<button class='opt ${selected===i?'selected':''}' data-i='${i}'>${String.fromCharCode(65+i)}. ${t}</button>`).join('');
+      quizEl.querySelectorAll('.opt').forEach(btn=>btn.onclick=()=>{ answers[idx]=+btn.dataset.i; render(); });
+      prevBtn.disabled = idx===0;
+      if(idx===questions.length-1){ nextBtn.classList.add('hidden'); finishBtn.classList.remove('hidden'); }
+      else { nextBtn.classList.remove('hidden'); finishBtn.classList.add('hidden'); }
+    }
+    function score(){
+      const roleCount = Object.fromEntries(roles.map(r=>[r,0]));
+      answers.forEach(a=>{ if(a!==null) roleCount[roles[a]]++; });
+      const sorted = Object.entries(roleCount).sort((a,b)=>b[1]-a[1]);
+      const traitScore = Object.fromEntries(traits.map(t=>[t,0]));
+      roles.forEach(r=>traits.forEach(t=>traitScore[t]+=roleCount[r]*weight[r][t]));
+      const max = Math.max(...Object.values(traitScore)) || 1;
+      bestRole.textContent = sorted[0][0];
+      bestPct.textContent = `${Math.round(sorted[0][1]/questions.length*100)}% role match`;
+      secondRole.textContent = sorted[1][0];
+      bars.innerHTML = traits.map(t=>`<div class='barrow'><div>${t}</div><div class='bar'><div class='fill' style='width:${Math.round(traitScore[t]/max*100)}%'></div></div><div>${Math.round(traitScore[t]/max*100)}%</div></div>`).join('');
+      resultCard.classList.remove('hidden');
+      resultCard.scrollIntoView({behavior:'smooth'});
+    }
+    prevBtn.onclick=()=>{ if(idx>0){ idx--; render(); } };
+    nextBtn.onclick=()=>{ if(answers[idx]===null) return alert('Please choose one option.'); if(idx<questions.length-1){ idx++; render(); } };
+    finishBtn.onclick=()=>{ if(answers[idx]===null) return alert('Please choose one option.'); score(); };
+    render();
+  </script>
+</body>
+</html>
