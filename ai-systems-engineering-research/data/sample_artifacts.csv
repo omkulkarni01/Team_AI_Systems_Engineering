@@ -1,0 +1,11 @@
+artifact_id,text
+DES-PWR-BUS,Design block: 120 V DC power distribution bus sized for 11.2 kW continuous load with 20 percent margin; solar array regulator interface.
+DES-BAT-PACK,Design block: lithium-ion battery pack 232 kg with enclosure and harness; supports eclipse transition power margin.
+DES-THM-LOOP,Design block: active thermal control loop with radiator panels holding avionics bay between -10 C and +45 C.
+DES-COM-HGA,Design block: high gain antenna and X-band transponder achieving 2 Mbps downlink at 1.5 AU.
+DES-ECU-SW,Software module: engine control unit startup sequence with torque calibration checksum verification and start inhibit logic.
+DES-GSE-LOADER,Software module: ground support equipment software loader with calibration version cross-check and operator confirmation dialog.
+DES-1553-IF,Design block: redundant MIL-STD-1553 bus interface exchanging propulsion and avionics status frames at 10 Hz.
+DES-NAV-STR,Design block: star tracker and IMU fusion providing 0.05 degree attitude determination.
+TST-ECU-START,Test case: verify ECU inhibits engine start when torque calibration data checksum fails.
+TST-COM-RATE,Test case: measure downlink data rate at simulated 1.5 AU link budget; pass at 2 Mbps or higher.

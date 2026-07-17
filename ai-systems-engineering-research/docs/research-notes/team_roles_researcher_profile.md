@@ -1,0 +1,631 @@
+<img src="https://r2cdn.perplexity.ai/pplx-full-logo-primary-dark%402x.png" style="height:64px;margin-right:32px"/>
+
+# *THE RESEARCHER*
+
+(Explorer/Analyst)
+
+Your Superpower:
+
+Finding truth through evidence.
+
+Core Question:
+
+"What does the data actually say?"
+YOUR MISSION:
+
+Challenge assumptions with facts and trends.
+
+ACTION CHECKLIST:
+
+Gather qualitative and quantitative data.
+
+Ask: "Do we have proof, or just an opinion?"
+
+Look for previous attempts and lessons learned.
+
+REFLECTION PROMPT:
+
+What assumption did we hold that the data just disproved?
+
+*THE VISIONARY*(Product Owner)
+Your Superpower: Keeping the big picture in focus.
+
+Core Question: "Are we still solving the right problem?"
+YOUR MISSION:
+
+Challenge assumptions with facts and trends.
+
+ACTION CHECKLIST:
+
+Gather qualitative and quantitative data.
+
+Ask: "Do we have proof, or just an opinion?"
+
+Look for previous attempts and lessons learned.
+
+REFLECTION PROMPT:
+
+What assumption did we hold that the data just disproved?
+*THE STORYTELLER*(Communication Expert)
+
+Your Superpower: Making complexity understandable.
+
+Core Question: "Why should anyone care?"
+antitative ust an op s and les
+
+MPT: d that t ?
+
+YOUR MISSION:
+
+Translate the team's work into a compelling narrative.
+
+ACTION CHECKLIST:
+
+Define the core message clearly.
+
+Adapt the pitch for different audiences.
+
+Ensure visuals match the story.
+
+REFLECTION PROMPT:
+
+If I had to explain this project to a stranger in 30 seconds, what would I say?
+
+*THE CHALLENGER*
+
+(Critical Thinker)
+
+Your Superpower:
+
+Improving quality through constructive critique.
+
+Core Question:
+
+"What could go wrong?"
+YOUR MISSION:
+
+Find blind spots and test the strength of ideas.
+
+ACTION CHECKLIST:
+
+Question popular ideas gently but firmly.
+
+Ask: "Are we solving the symptom or the
+
+root cause?"
+
+Consider the perspective of the most vulnerable.
+
+REFLECTION PROMPT:
+
+What is the strongest argument against our current idea?THE CATALYST
+
+(Scrum Master)
+
+Your Superpower: Unblocking the team and keeping momentum.
+
+Core Question:
+"What's our next concrete step?""""" do  deep research on this roles for the team working on the challenge og the Airbus on AI systesm engineering...create a quiz based on ur reserahc which provides the option based questions deffinging the chracteristics of the individual and provide the barchart or personality traits  which will assign the role to individual
+
+Here’s a structured role model and a ready‑to‑use quiz you can run in an Airbus AI systems‑engineering challenge team to assign people to the five roles (Researcher, Visionary, Storyteller, Challenger, Catalyst) and visualize their trait profile as a bar chart.
+
+***
+
+## Context: Airbus, AI \& Systems Engineering
+
+In Airbus AI and systems‑engineering work, teams operate in a safety‑critical, highly regulated environment where AI must respect physics, certification constraints, and complex socio‑technical systems.[^1_1][^1_2]
+Recent Airbus digital challenges have focused on AI, data analytics, cybersecurity and model‑based systems engineering, using short sprints and interdisciplinary teams of engineers, data scientists and domain experts.[^1_3]
+
+This means you need roles that cover:
+
+- Deep analytical and validation work (Researcher).
+- Product direction and problem framing (Visionary).
+- Communication and stakeholder alignment (Storyteller).
+- Risk, failure modes and ethics (Challenger).
+- Flow, process and collaboration (Catalyst / Scrum Master‑like role).[^1_4][^1_5][^1_6]
+
+***
+
+## The five archetypal roles
+
+The table below maps your five archetypes to their core focus, strengths and analogous roles in known frameworks (Belbin, Scrum, team‑role models).
+
+
+| Role | Core focus in team | Typical strengths (in AI/SE context) | Similar to in literature |
+| :-- | :-- | :-- | :-- |
+| Researcher | Evidence, models, data quality, experiments | Analytical depth, rigor, testing assumptions, validation in safety‑critical AI | Monitor Evaluator / Specialist (Belbin)[^1_7][^1_8] |
+| Visionary | Problem framing, product direction, value and scope | Big‑picture thinking, linking AI solution to aircraft/program goals | Visionary / Product Owner / AI Product Manager[^1_4][^1_9][^1_5] |
+| Storyteller | Shared understanding, buy‑in, external/internal communication | Translating technical work into clear narratives and visuals | Co‑ordinator / Communicator roles[^1_10][^1_11] |
+| Challenger | Risk, failure modes, ethics, robustness | Critical thinking, spotting blind spots, testing edge cases and assumptions | Challenger / Monitor‑like critical role[^1_12][^1_7] |
+| Catalyst | Flow, process, unblockers, team dynamics | Facilitation, coaching, resolving impediments, maintaining momentum | Scrum Master / Facilitator / Catalyst archetype[^1_4][^1_13] |
+
+
+***
+
+## Role profiles in an Airbus AI systems‑engineering challenge
+
+### Researcher (Explorer / Analyst)
+
+- Focuses on “What does the data actually say?” and on validating AI models against engineering and safety constraints.[^1_1]
+- Typical tasks: designing experiments, checking data lineage from aircraft systems, comparing AI predictions to physics‑based models, documenting evidence for regulators.[^1_3][^1_1]
+- Failure modes: analysis paralysis, over‑focusing on local model improvements rather than system‑level impact.
+
+
+### Visionary (Product Owner)
+
+- Holds the overall picture: “Are we still solving the right problem for Airbus/the program?”[^1_4][^1_5]
+- Typical tasks: clarifying challenge goal (e.g., reduce maintenance cost vs delay minutes), prioritizing features, balancing innovation with certifiability and integration into existing systems.[^1_1][^1_2]
+- Failure modes: detaching from constraints (certification, data availability) or changing direction too often for the team to execute.
+
+
+### Storyteller (Communication Expert)
+
+- Ensures that stakeholders, coaches and judges understand why the solution matters and how it works at the right level of detail.[^1_11]
+- Typical tasks: preparing 30‑second and 5‑minute pitches, aligning visuals (architecture diagrams, MBSE models, dashboards) with the narrative, tailoring messages to engineers vs business vs safety experts.[^1_3]
+- Failure modes: oversimplifying technical risk, or making the story more “flashy” than accurate.
+
+
+### Challenger (Critical Thinker)
+
+- Asks “What could go wrong?” and “Are we solving the root cause, not just the symptom?”[^1_12]
+- Typical tasks: stress‑testing assumptions (data bias, operational edge cases), anticipating failure modes in flight or maintenance operations, raising ethical and safety concerns early.[^1_1][^1_7]
+- Failure modes: becoming overly negative, blocking progress instead of proposing alternatives.
+
+
+### Catalyst (Scrum‑Master‑like)
+
+- Keeps the team unblocked and maintains momentum: “What’s our next concrete step?”[^1_4][^1_6]
+- Typical tasks: planning short sprints, facilitating stand‑ups and retros, managing dependencies (e.g., access to Airbus datasets, tooling), protecting the team from noise while keeping them aligned with the challenge timeline.[^1_3]
+- Failure modes: slipping into passive coordination instead of active facilitation, or trying to own product decisions (overlapping with Visionary).
+
+***
+
+## Trait model and bar chart
+
+To move from “roles” to a bar chart per individual, we can define a small set of underlying traits and then map them to roles.
+
+### Core trait dimensions
+
+For a systems‑engineering AI challenge, five pragmatic traits work well (inspired by team‑role and leadership research).[^1_13][^1_9][^1_7]
+
+- Analytical – enjoys data, evidence, structured problem‑solving.
+- Big‑picture – thinks strategically about systems, users, long‑term impact.
+- Communication – explains ideas clearly, adapts to different audiences.
+- Critical – challenges assumptions, sees risks and edge cases.
+- Facilitation – helps others collaborate, manages process and dynamics.
+
+
+### Role–trait emphasis matrix
+
+You can think of each role as “weighted” on these traits (0 = low, 5 = very high). This example matrix is what I used to generate the sample bar chart:
+
+
+| Role | Analytical | Big‑picture | Communication | Critical | Facilitation |
+| :-- | --: | --: | --: | --: | --: |
+| Researcher | 5 | 2 | 2 | 4 | 1 |
+| Visionary | 3 | 5 | 3 | 3 | 2 |
+| Storyteller | 2 | 3 | 5 | 2 | 3 |
+| Challenger | 4 | 3 | 3 | 5 | 1 |
+| Catalyst | 3 | 4 | 4 | 3 | 5 |
+
+Using a hypothetical participant profile and this matrix, we computed a bar chart of their fit to each role as an example.
+
+![](data:image/png;base64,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ajHIEBERkWoxyBAREZFqMcgQERGRajHIEBERkWoxyBAREZFqMcgQERGRajHIEBERkWoxyBAREZFqMcgQERGRajHIEBERkWoxyBAREZFqMcgQERGRajHIEBERkWoxyBAREZFqMcgQERGRajHIEBERkWoxyBAREZFqMcgQERGRajHIEBERkWoxyBAREZFqmTTIREREoEWLFrCzs4OTkxN69+6NuLg4g3kyMzMRFhYGR0dH2NraIjAwEElJSSaqmIiIiMoTkwaZffv2ISwsDAcPHsSuXbuQk5ODF154AXfv3lXmGTNmDLZs2YLo6Gjs27cP165dQ58+fUxYNREREZUXFU258O3btxs8X7ZsGZycnHD06FF06NABaWlpWLJkCVavXo3OnTsDAKKiolC/fn0cPHgQrVu3NkXZREREVE6UqzEyaWlpAAAHBwcAwNGjR5GTkwM/Pz9lHi8vL9SoUQOxsbGF9pGVlYX09HSDBxERET2byk2QycvLw+jRo9G2bVs0bNgQAJCYmAgLCwvY29sbzOvs7IzExMRC+4mIiIBer1cebm5uT7p0IiIiMpFyE2TCwsLwxx9/YM2aNY/VT3h4ONLS0pTH1atXy6hCIiIiKm9MOkYm39tvv40ffvgB+/fvR/Xq1ZV2FxcXZGdnIzU11eCsTFJSElxcXArtS6vVQqvVPumSiYiIqBww6RkZEcHbb7+NjRs34qeffkLNmjUNpvv4+MDc3BwxMTFKW1xcHBISEuDr6/u0yyUiIqJyxqRnZMLCwrB69Wp8//33sLOzU8a96PV6WFlZQa/XIzQ0FGPHjoWDgwN0Oh1GjhwJX19fXrFEREREpg0yCxcuBAB06tTJoD0qKgrBwcEAgHnz5qFChQoIDAxEVlYW/P39sWDBgqdcKREREZVHJg0yIlLiPJaWloiMjERkZORTqIiIiIjUpNxctURERERUWgwyREREpFoMMkRERKRaDDJERESkWgwyREREpFoMMkRERKRaDDJERESkWgwyREREpFoMMkRERKRaDDJERESkWgwyREREpFoMMkRERKRaDDJERESkWgwyREREpFoMMkRERKRaDDJERESkWgwyREREpFoMMkRERKRaDDJERESkWgwyREREpFoMMkRERKRaDDJERESkWgwyREREpFoMMkRERKRaDDJERESkWgwyREREpFoMMkRERKRaDDJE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)
+
+You will compute each real person’s bar chart from their quiz answers using the scoring method described at the end.
+
+***
+
+## Quiz structure and usage
+
+- Format: 15 questions, each with five options (A–E).
+- Each option corresponds primarily to one of the five roles, and thus indirectly to a trait profile.
+- Administration: Individuals answer alone (self‑assessment) and then discuss results as a team.
+- Output:
+    - Role scores (which role they are strongest in / secondary).
+    - Derived trait scores (Analytical, Big‑picture, Communication, Critical, Facilitation) that you visualize as a bar chart.
+
+Below are the questions and options. You can keep A–E mapping consistent (e.g. A=Researcher, B=Visionary, C=Storyteller, D=Challenger, E=Catalyst), but do not tell participants this upfront.
+
+***
+
+## Quiz questions (15 items, multiple choice)
+
+For each question, choose the option that best describes what you would *actually* do in the Airbus AI systems‑engineering challenge context.
+
+### 1. Faced with an open challenge brief (e.g., “improve fleet availability with AI”), what is your first instinct?
+
+A. Dig into existing data, logs and prior analyses to understand what’s already known.
+B. Clarify the big outcome and sketch several possible solution directions.
+C. Think about how to explain the problem and opportunity in a simple story.
+D. List potential failure modes, constraints and “gotchas” that could sink ideas.
+E. Get people together, propose a quick plan and assign first steps.
+
+### 2. When the team disagrees about which use case to prioritize, you usually:
+
+A. Pull numbers, evidence or experiments to compare options objectively.
+B. Reframe the discussion around the long‑term vision and user impact.
+C. Summarize everyone’s views so that people feel heard and aligned.
+D. Challenge hidden assumptions and ask, “What are we not considering?”
+E. Facilitate a short decision process (e.g., dot‑vote, timebox, decide and commit).
+
+### 3. How do you prefer to contribute during technical design sessions?
+
+A. Deep‑dive into model choices, data quality, and validation plans.
+B. Connect design decisions to system architecture and roadmap.
+C. Turn complex diagrams into understandable visuals and analogies.
+D. Probe edge cases, worst‑case scenarios, and safety implications.
+E. Keep the discussion focused, balanced, and moving toward concrete outcomes.
+
+### 4. Under time pressure before a milestone review with Airbus coaches, you are most likely to:
+
+A. Run one more critical test or analysis to strengthen evidence.
+B. Re‑check that what we deliver still aligns with the original challenge goal.
+C. Refine the story, slides and demo flow to make it compelling.
+D. Stress‑test the proposal for weaknesses the reviewers might attack.
+E. Coordinate tasks, remove bottlenecks and ensure the team is ready on time.
+
+### 5. When working with domain experts (e.g., safety, structures, operations), your natural tendency is to:
+
+A. Ask detailed questions and translate their inputs into model features or constraints.
+B. Explore strategic opportunities their domain opens for future products or services.
+C. Translate their jargon into language the rest of the team and judges understand.
+D. Test their assumptions and explore risks that might be underestimated.
+E. Build relationships, schedule sessions, and ensure their feedback fits into the team’s cadence.
+
+### 6. How do you react when an exciting idea appears but data or constraints look shaky?
+
+A. Investigate data sources and limitations to see if the idea is actually feasible.
+B. Consider whether, despite constraints, the idea moves the program in a valuable direction.
+C. Think about how to position the idea so stakeholders understand both promise and limits.
+D. Immediately look for ways it could fail in real‑world operations.
+E. Help the team quickly decide whether to pursue, park, or pivot.
+
+### 7. What type of work energizes you the most?
+
+A. Designing experiments, analyzing results, and writing technical notes.
+B. Visioning future capabilities and mapping them to business or mission outcomes.
+C. Crafting narratives, presentations and visual explanations.
+D. Debating ideas, improving them through critique, and checking robustness.
+E. Orchestrating people, meetings and workflows to make things happen.
+
+### 8. In team conflict, your default contribution is to:
+
+A. Bring objective data or test results to depersonalize the discussion.
+B. Remind everyone of the shared vision and why the project matters.
+C. Rephrase positions to increase mutual understanding and reduce tension.
+D. Point out logical gaps and re‑center on root causes.
+E. Facilitate a fair, time‑bounded conversation and move the team to a decision.
+
+### 9. How do you feel about presenting to a mixed audience (technical + non‑technical)?
+
+A. I prefer to support with analysis and be present for detailed questions.
+B. I focus on the big “why” and future impact while others explain technical details.
+C. I love owning the presentation and tailoring depth to the audience.
+D. I often ask pointed questions back to the audience to uncover concerns.
+E. I’m happy to present but mostly care about organizing who covers what and when.
+
+### 10. When the team has produced a first working prototype, what do you naturally focus on?
+
+A. Validating performance and error modes rigorously against realistic data and constraints.
+B. Assessing whether this prototype really addresses the high‑value use case.
+C. Shaping the demo narrative, user journey and visual story around the prototype.
+D. Challenging assumptions about deployment, maintainability and failure handling.
+E. Planning next iterations, feedback loops and integration steps.
+
+### 11. What bothers you most in a project?
+
+A. Decisions made without proper evidence or testing.
+B. Losing sight of the overall goal and impact.
+C. Poor communication that confuses stakeholders or judges.
+D. Unchallenged groupthink and hidden risks.
+E. Blockers, unclear responsibilities and slow progress.
+
+### 12. Thinking about your past projects, others most often come to you when they need:
+
+A. Data analysis, technical investigation or “can you check this model?”
+B. A sense of direction, priorities or “what are we really trying to do?”
+C. Help with slides, messaging, or explaining something complex.
+D. A critical review, devil’s advocate input or risk assessment.
+E. Help unblocking processes, aligning people or organizing work.
+
+### 13. How do you usually read a long technical or regulatory document?
+
+A. Carefully, annotating important data, requirements and edge conditions.
+B. Skimming to understand implications for system strategy and product direction.
+C. Extracting key points and visuals to brief others.
+D. Looking for inconsistencies, loopholes and potential risk areas.
+E. Focusing on action items, deadlines and who needs to do what.
+
+### 14. In a retrospective after a sprint, what is your main contribution?
+
+A. Reviewing quality of analysis and tests; proposing improvements to technical rigor.
+B. Reflecting on whether we moved toward the vision and challenge objectives.
+C. Capturing learnings and communicating them clearly to the wider community.
+D. Highlighting root causes of issues and suggesting structural fixes.
+E. Facilitating the session and translating insights into concrete changes for next sprint.
+
+### 15. If you had to pick one sentence that best fits you, it would be:
+
+A. “I trust evidence more than opinions.”
+B. “I keep us oriented toward the right problem.”
+C. “I make complex things understandable.”
+D. “I improve ideas by constructively challenging them.”
+E. “I keep the team moving and unblocked.”
+
+***
+
+## Scoring method to assign roles and traits
+
+Here is a simple, transparent scoring process you can implement in a spreadsheet or script:
+
+### 1. Map options to roles
+
+Keep a consistent mapping:
+
+- A → Researcher
+- B → Visionary
+- C → Storyteller
+- D → Challenger
+- E → Catalyst
+
+For each participant:
+
+- Count how many A, B, C, D, E they chose (over 15 questions).
+- These counts give raw role scores:
+    - Researcher_score = number of As, Visionary_score = Bs, etc.
+
+Primary role = the highest score.
+Secondary role = the second‑highest score (useful if there is a tie or blended profile).
+
+### 2. Map roles to trait scores
+
+Use the role–trait matrix above. For each participant:
+
+1. For each role R and each trait T, take the weight W(R,T) from the matrix (0–5).
+2. Multiply W(R,T) by the participant’s score for that role (number of answers mapped to R).
+3. Sum across roles for each trait:
+
+- Analytical = Σ over roles R of [Role_score(R) × W(R, Analytical)].
+- Big‑picture, Communication, Critical, Facilitation similarly.
+
+4. Optionally normalize each trait to a simple 0–100 scale (e.g. divide by the maximum possible and multiply by 100).
+
+### 3. Build the bar chart
+
+For each individual, create a bar chart with:
+
+- X‑axis: the five traits.
+- Y‑axis: normalized trait scores (e.g. 0–100).
+- Optionally add a second bar chart for the five roles using the raw counts or normalized percentages.
+
+The example bar chart shown earlier (Role Fit Scores) was generated using this type of weighting and an example profile and can be used as a visual template.
+
+***
+
+## How to use this in your Airbus challenge
+
+- Before the challenge: Ask all team members to complete the quiz individually and compute their role and trait profiles.
+- During team formation: Ensure that in each sub‑team (e.g., one per use case or workstream) you have at least one strong Researcher, one Visionary or Challenger, one Storyteller, and one Catalyst, as team‑role literature suggests balanced profiles improve performance.[^1_7][^1_8]
+- During the challenge: Use profiles dynamically—e.g., a Storyteller leading final pitch preparation, a Challenger doing pre‑review risk sweeps, a Catalyst facilitating stand‑ups, etc.[^1_4][^1_3]
+
+If you tell me what tools (Excel, Miro, custom web app) you plan to use, I can help you turn this into a concrete scoring sheet or interactive dashboard next.
+<span style="display:none">[^1_14][^1_15]</span>
+
+<div align="center">⁂</div>
+
+[^1_1]: https://dataford.io/interview-guides/airbus-group/ai-engineer
+
+[^1_2]: https://www.airbus.com/en/careers/professionals/technology-engineering-careers
+
+[^1_3]: https://www.airbus.com/en/airbus-digital-challenge
+
+[^1_4]: https://www.aha.io/roadmapping/guide/agile/what-are-scrum-roles
+
+[^1_5]: https://zenvanriel.com/ai-engineer-blog/ai-team-structure-and-roles-building-engineering-organizations/
+
+[^1_6]: https://kitchen.co/blog/scrum-roles/
+
+[^1_7]: https://www.ifm.eng.cam.ac.uk/research/dmg/tools-and-techniques/belbins-team-roles/
+
+[^1_8]: https://www.belbin.com/about/belbin-team-roles
+
+[^1_9]: https://aboveorbeyondjm.com/team-role-profile/
+
+[^1_10]: https://www.iapm.net/en/blog/team-roles-according-to-belbin/
+
+[^1_11]: https://www.arealme.com/team-roles-test/en/
+
+[^1_12]: http://www.juergenkramer.com/wp-content/uploads/2011/01/Team-Roles-Description.pdf
+
+[^1_13]: https://www.colorpersonalitytest.net/personality-types/the-catalyst/
+
+[^1_14]: https://www.linkedin.com/pulse/who-you-need-your-software-development-team-7-key-positions-9ycxe
+
+[^1_15]: https://www.facebook.com/jciwhq/posts/unveiling-the-secret-to-successful-organizations-meet-the-four-dynamic-personali/611975170971204/
+
+
+---
+
+# provide an website which will provide this indetail where they can attempt the quiz and see the roles  which  coukd be good fit
+
+Yes — the best fit is a **no-code personality quiz website** where people answer the role questions and instantly see their best-matching role plus a trait bar chart. A strong option is **Involve.me** or **Jotform**, because both support personality quizzes, custom result pages, and visual result reporting.[^2_1][^2_2]
+
+## Recommended website options
+
+| Platform | Best for | Why it fits your use case |
+| :-- | :-- | :-- |
+| Involve.me | Smooth quiz landing page | Supports personality quizzes, custom outcomes, and a mobile-friendly quiz experience.[^2_1][^2_3] |
+| Jotform | Fast setup + reporting | Lets you build personality quizzes and analyze results visually in reports.[^2_2] |
+| ScoreApp | Lead-gen style assessments | Supports segmented quiz outcomes and dynamic result pages.[^2_4] |
+| Formaloo | Logic-based assessments | Good for calculated personality results and tailored ending pages.[^2_5] |
+| Formly | Quiz + charts | Offers scoring quizzes and automatic charts for respondents.[^2_6][^2_7] |
+
+## Best choice for your project
+
+For your Airbus AI systems-engineering role quiz, **Involve.me** is the cleanest choice if you want a polished quiz page people can attempt directly in the browser.[^2_3][^2_1]
+If you want the quiz to also show **charts and structured results**, **Jotform** or **Formly** are strong because they support scoring and visual result presentation.[^2_2][^2_7]
+
+## What the website should do
+
+Your website should include these parts:
+
+- A landing page explaining the five roles: Researcher, Visionary, Storyteller, Challenger, Catalyst.
+- The quiz itself, with 12–15 multiple-choice questions.
+- Automatic scoring by role.
+- A results page showing the top role, second-best role, and a personality/trait bar chart.
+- A short explanation of what that role means for an Airbus AI challenge.
+
+This matches what quiz platforms like Involve.me, Jotform, and Formly are designed to do with personality-style assessments and dynamic outcomes.[^2_7][^2_1][^2_2]
+
+## Practical recommendation
+
+If you want the easiest path, build it on **Involve.me** and use the result page to show:
+
+1. top role,
+2. secondary role,
+3. trait bar chart,
+4. “best fit in the team” explanation.[^2_1][^2_3]
+
+If you want, I can next create the **exact website structure and copy** for the landing page, quiz page, and results page so it’s ready to build.
+<span style="display:none">[^2_10][^2_11][^2_12][^2_13][^2_14][^2_15][^2_16][^2_17][^2_18][^2_19][^2_20][^2_8][^2_9]</span>
+
+<div align="center">⁂</div>
+
+[^2_1]: https://www.involve.me/personality-quiz-maker
+
+[^2_2]: https://www.jotform.com/personality-quiz-maker/
+
+[^2_3]: https://www.involve.me/quiz-maker
+
+[^2_4]: https://www.scoreapp.com/profile-quiz/
+
+[^2_5]: https://help.formaloo.com/en/articles/8505582-how-to-create-a-personality-quiz-with-tailored-ending-pages
+
+[^2_6]: https://help.getformly.com/en/articles/9989521-create-a-personality-quiz
+
+[^2_7]: https://www.getformly.com/quiz-builder
+
+[^2_8]: https://scholarworks.lib.csusb.edu/cgi/viewcontent.cgi?params=%2Fcontext%2Fetd%2Farticle%2F2991%2F\&path_info=auto_convert.pdf
+
+[^2_9]: https://embeddable.co/free-personality-quiz-widgets
+
+[^2_10]: https://www.sanity.io/learn/course/introduction-to-users-and-roles/roles-quiz
+
+[^2_11]: https://smartquizbuilder.com
+
+[^2_12]: https://www.youtube.com/watch?v=D-LsFMUzreI
+
+[^2_13]: https://www.typeform.com/quizzes
+
+[^2_14]: https://quiz-plugin.com/how-to-create-a-personality-quiz/
+
+[^2_15]: https://www.youtube.com/watch?v=BdOJywjh0TQ
+
+[^2_16]: https://www.opinionstage.com/quiz/online-personality-quiz-maker/
+
+[^2_17]: https://www.youtube.com/watch?v=jcIbo2l044E
+
+[^2_18]: https://www.commoninja.com/widgets/personality-quiz/web-com-website-builder
+
+[^2_19]: https://diy-your-quiz.vercel.app
+
+[^2_20]: https://www.youtube.com/watch?v=UWgcMmOCoIs
+
+
+---
+
+# can i get a readymade code to cretae this quiz
+
+Yes — I’ve prepared a ready-to-use single-file **website code** for the quiz, including the 15 questions, role scoring, and a trait bar chart on the results page. It’s saved as an HTML file you can open in any browser or host on a static site.
+
+## What it includes
+
+- Landing section for the Airbus AI team-role quiz.
+- 15 multiple-choice questions.
+- Automatic scoring into the five roles.
+- Results page with primary role, secondary role, and trait bars.
+- Clean responsive design for desktop and mobile.
+
+
+## How to use it
+
+1. Download the HTML file.
+2. Open it in your browser to test it locally.
+3. Upload it to GitHub Pages, Netlify, or any static web host.
+4. Share the link with your team so they can take the quiz.
+
+## What I can do next
+
+I can also turn this into:
+
+- a React app,
+- a Google Forms version,
+- or a version with a nicer results dashboard and downloadable CSV scoring.
+
+---
+
+# provide a rqeuiremnt based problem statement
+
+Here is a **requirements-based problem statement** you can use for your Airbus AI systems-engineering quiz project. A good problem statement should define the business need, the user perspective, the constraints, and the success criteria so the team can turn it into a verifiable solution.[^4_1][^4_2][^4_3]
+
+## Problem statement
+
+Airbus challenge teams need a structured way to identify each member’s strongest working role so they can collaborate effectively on AI systems-engineering problems, but role assignment is often based on opinion rather than evidence.[^4_4][^4_3]
+The solution shall provide a web-based quiz that lets participants answer role-behavior questions and then automatically assigns them to one or more of five team roles: Researcher, Visionary, Storyteller, Challenger, and Catalyst.[^4_2][^4_5]
+
+## Requirements-based version
+
+The application shall:
+
+- Allow a participant to complete a role-assignment quiz in under 5 minutes.
+- Support 15 multiple-choice questions with five answer options per question.
+- Map each option to one of the five roles.
+- Calculate a primary role and secondary role from the participant’s responses.
+- Display a results page with role ranking and a trait bar chart.
+- Explain what each role means in an Airbus AI systems-engineering team.
+- Work on desktop and mobile browsers.
+- Be easy to host as a simple website or static app.
+
+
+## Success criteria
+
+The solution will be considered successful if:
+
+- Users can complete the quiz without guidance.
+- The system assigns a role automatically after submission.
+- The results page clearly shows the user’s best-fit role.
+- The trait chart is readable and useful for team discussion.
+- The quiz can be reused for multiple challenge teams without changing the core logic.
+
+
+## Shorter version for a document
+
+**Problem statement:**
+Airbus challenge teams need an evidence-based way to assign members to complementary working roles in AI systems-engineering projects. The current approach is subjective and inconsistent, so the team requires a web-based quiz that collects responses, scores role fit, and displays a clear role assignment with supporting trait visuals.[^4_6][^4_7][^4_4]
+
+If you want, I can turn this into a **formal requirement document** with headings like objective, scope, functional requirements, non-functional requirements, and acceptance criteria.
+<span style="display:none">[^4_10][^4_8][^4_9]</span>
+
+<div align="center">⁂</div>
+
+[^4_1]: https://www.pmi.org/learning/library/product-requirements-definition-process-foundation-1894
+
+[^4_2]: https://www.atlassian.com/agile/product-management/requirements
+
+[^4_3]: https://www.perforce.com/blog/alm/requirements-engineering-examples
+
+[^4_4]: https://www.informit.com/articles/article.aspx?p=3172444
+
+[^4_5]: https://www.productplan.com/glossary/product-requirements-document/
+
+[^4_6]: https://www.youtube.com/watch?v=PefG9aHMVyg
+
+[^4_7]: https://www.productboard.com/blog/product-requirements-document-guide/
+
+[^4_8]: https://www.edge-ai-vision.com/wp-content/uploads/2021/05/TI029_DalMutto_Airbus.pdf
+
+[^4_9]: https://www.stickyminds.com/article/requirements-engineering-our-best-practices
+
+[^4_10]: https://desklib.com/study-documents/artificial-intelligence-airbus/
+

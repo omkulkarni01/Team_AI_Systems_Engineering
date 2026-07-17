@@ -1,0 +1,213 @@
+
+<h2 class="sr-only">Systems engineering automation tools currently available — categorised reference, 2025</h2>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font-sans,sans-serif)}
+  .wrap{padding:1.25rem 0}
+  .section-hdr{font-size:13px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--color-text-secondary);margin:1.5rem 0 .6rem}
+  .section-hdr:first-child{margin-top:0}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin-bottom:.25rem}
+  .card{border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:12px 14px;background:var(--color-background-primary)}
+  .card-top{display:flex;align-items:flex-start;gap:9px;margin-bottom:7px}
+  .badge{flex-shrink:0;width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500}
+  .badge-purple{background:#EEEDFE;color:#3C3489} .badge-teal{background:#E1F5EE;color:#085041}
+  .badge-amber{background:#FAEEDA;color:#633806} .badge-coral{background:#FAECE7;color:#712B13}
+  .badge-blue{background:#E6F1FB;color:#0C447C}  .badge-gray{background:#F1EFE8;color:#444441}
+  .badge-green{background:#EAF3DE;color:#27500A} .badge-pink{background:#FBEAF0;color:#72243E}
+  @media(prefers-color-scheme:dark){
+    .badge-purple{background:#3C3489;color:#CECBF6} .badge-teal{background:#085041;color:#9FE1CB}
+    .badge-amber{background:#633806;color:#FAC775} .badge-coral{background:#712B13;color:#F5C4B3}
+    .badge-blue{background:#0C447C;color:#B5D4F4}  .badge-gray{background:#444441;color:#D3D1C7}
+    .badge-green{background:#27500A;color:#C0DD97} .badge-pink{background:#72243E;color:#F4C0D1}
+  }
+  .card-name{font-size:13px;font-weight:500;color:var(--color-text-primary);line-height:1.3}
+  .card-vendor{font-size:11px;color:var(--color-text-secondary);margin-top:1px}
+  .pill-row{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:6px}
+  .pill{font-size:10px;font-weight:500;padding:2px 7px;border-radius:20px;border:0.5px solid}
+  .pill-purple{color:#534AB7;border-color:#AFA9EC;background:#EEEDFE}
+  .pill-teal{color:#0F6E56;border-color:#5DCAA5;background:#E1F5EE}
+  .pill-amber{color:#854F0B;border-color:#EF9F27;background:#FAEEDA}
+  .pill-blue{color:#185FA5;border-color:#85B7EB;background:#E6F1FB}
+  .pill-gray{color:#5F5E5A;border-color:#B4B2A9;background:#F1EFE8}
+  .pill-green{color:#3B6D11;border-color:#97C459;background:#EAF3DE}
+  .pill-coral{color:#993C1D;border-color:#F0997B;background:#FAECE7}
+  .pill-pink{color:#993556;border-color:#ED93B1;background:#FBEAF0}
+  @media(prefers-color-scheme:dark){
+    .pill-purple{color:#CECBF6;border-color:#534AB7;background:#26215C}
+    .pill-teal{color:#9FE1CB;border-color:#0F6E56;background:#04342C}
+    .pill-amber{color:#FAC775;border-color:#BA7517;background:#412402}
+    .pill-blue{color:#B5D4F4;border-color:#185FA5;background:#042C53}
+    .pill-gray{color:#D3D1C7;border-color:#5F5E5A;background:#2C2C2A}
+    .pill-green{color:#C0DD97;border-color:#3B6D11;background:#173404}
+    .pill-coral{color:#F5C4B3;border-color:#993C1D;background:#4A1B0C}
+    .pill-pink{color:#F4C0D1;border-color:#993556;background:#4B1528}
+  }
+  .card-desc{font-size:12px;color:var(--color-text-secondary);line-height:1.5}
+  .ai-flag{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:500;padding:2px 6px;border-radius:4px;background:#EAF3DE;color:#27500A;border:0.5px solid #97C459;margin-top:6px}
+  @media(prefers-color-scheme:dark){.ai-flag{background:#173404;color:#C0DD97;border-color:#3B6D11}}
+  .ai-dot{width:5px;height:5px;border-radius:50%;background:#639922;flex-shrink:0}
+  @media(prefers-color-scheme:dark){.ai-dot{background:#97C459}}
+  .legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:1rem;padding-top:.75rem;border-top:0.5px solid var(--color-border-tertiary)}
+  .leg-item{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--color-text-secondary)}
+  .leg-sq{width:10px;height:10px;border-radius:3px}
+</style>
+
+<div class="wrap">
+
+<div class="section-hdr">MBSE modelling platforms</div>
+<div class="grid">
+  <div class="card">
+    <div class="card-top"><div class="badge badge-purple">CM</div><div><div class="card-name">Cameo Systems Modeler</div><div class="card-vendor">Dassault Systèmes (No Magic)</div></div></div>
+    <div class="pill-row"><span class="pill pill-purple">SysML v1/v2</span><span class="pill pill-gray">SoA</span></div>
+    <div class="card-desc">Industry benchmark for SysML modelling; integrates with DOORS, Polarion, Teamcenter via ReqIF. LLM plug-in (GPT-4o) demonstrated at MBSE Cyber Symposium 2025.</div>
+    <div class="ai-flag"><span class="ai-dot"></span>LLM plug-in (2025)</div>
+  </div>
+  <div class="card">
+    <div class="card-top"><div class="badge badge-purple">RH</div><div><div class="card-name">IBM Rhapsody SE / ELM</div><div class="card-vendor">IBM</div></div></div>
+    <div class="pill-row"><span class="pill pill-purple">SysML v1/v2</span><span class="pill pill-blue">AI agent</span></div>
+    <div class="card-desc">Dec 2025 release: MBSE use-case discovery agent interprets NL requirements and auto-creates model elements. Engineering AI Hub 1.1 adds requirement quality analysis.</div>
+    <div class="ai-flag"><span class="ai-dot"></span>MBSE agent (Dec 2025)</div>
+  </div>
+  <div class="card">
+    <div class="card-top"><div class="badge badge-purple">EA</div><div><div class="card-name">Enterprise Architect</div><div class="card-vendor">Sparx Systems</div></div></div>
+    <div class="pill-row"><span class="pill pill-purple">SysML</span><span class="pill pill-gray">UML</span></div>
+    <div class="card-desc">Cost-effective multi-notation modeller widely used in defence and transport. Script-driven automation; growing AI plugin ecosystem from community.</div>
+  </div>
+  <div class="card">
+    <div class="card-top"><div class="badge badge-teal">CA</div><div><div class="card-name">Capella / ARCADIA</div><div class="card-vendor">Obeo / Eclipse (open source)</div></div></div>
+    <div class="pill-row"><span class="pill pill-teal">Open source</span><span class="pill pill-gray">ARCADIA</span></div>
+    <div class="card-desc">Airbus-born architecture modelling method and tool. Preferred by European defence programmes. Active AI-MBSE research via Confiance.ai and Toulouse University chair.</div>
+    <div class="ai-flag"><span class="ai-dot"></span>Airbus research origin</div>
+  </div>
+  <div class="card">
+    <div class="card-top"><div class="badge badge-blue">iM</div><div><div class="card-name">Intelligent MBSE (iMBSE)</div><div class="card-vendor">STC / Arcfield</div></div></div>
+    <div class="pill-row"><span class="pill pill-blue">RAG</span><span class="pill pill-blue">SysML v2</span></div>
+    <div class="card-desc">Launched Apr 2025. AI-native tool: RAG-powered document mining, auto-generates model artefacts, integrates with all major SysML tools. Cloud or on-prem, incl. classified envs.</div>
+    <div class="ai-flag"><span class="ai-dot"></span>AI-native (Apr 2025)</div>
+  </div>
+  <div class="card">
+    <div class="card-top"><div class="badge badge-blue">TG</div><div><div class="card-name">ThunderGraph</div><div class="card-vendor">ThunderGraph.ai</div></div></div>
+    <div class="pill-row"><span class="pill pill-blue">Graph AI</span><span class="pill pill-blue">SysML v2</span></div>
+    <div class="card-desc">AI graph agent builds SysML models incrementally from documents using breadth-first traversal + dynamic prompting. Auto-verifies consistency against source docs.</div>
+    <div class="ai-flag"><span class="ai-dot"></span>AI-native startup</div>
+  </div>
+</div>
+
+<div class="section-hdr">Requirements management</div>
+<div class="grid">
+  <div class="card">
+    <div class="card-top"><div class="badge badge-amber">DN</div><div><div class="card-name">DOORS / DOORS Next</div><div class="card-vendor">IBM</div></div></div>
+    <div class="pill-row"><span class="pill pill-amber">ReqIF</span><span class="pill pill-gray">Aerospace std.</span></div>
+    <div class="card-desc">Dominant aerospace & defence requirements tool. AI Hub 1.1 adds NL requirement quality analysis and synopsis generation. ELM 7.2 improves traceability performance.</div>
+    <div class="ai-flag"><span class="ai-dot"></span>AI Hub integration</div>
+  </div>
+  <div class="card">
+    <div class="card-top"><div class="badge badge-amber">PO</div><div><div class="card-name">Polarion ALM</div><div class="card-vendor">Siemens</div></div></div>
+    <div class="pill-row"><span class="pill pill-amber">ALM</span><span class="pill pill-gray">Teamcenter link</span></div>
+    <div class="card-desc">Web-based requirements & test management tightly integrated with Teamcenter and Simcenter. Part of Siemens' wider SLM suite. AI-powered change-impact alerts in 2025 roadmap.</div>
+  </div>
+  <div class="card">
+    <div class="card-top"><div class="badge badge-amber">JA</div><div><div class="card-name">Jama Connect</div><div class="card-vendor">Jama Software</div></div></div>
+    <div class="pill-row"><span class="pill pill-amber">ReqIF</span><span class="pill pill-blue">AI assist</span></div>
+    <div class="card-desc">Strong in medical devices and automotive. Acquired for $1.2B (Oct 2025). AI features: NL requirement search, impact analysis, duplication detection. Integrates with Cameo & Rhapsody.</div>
+  </div>
+  <div class="card">
+    <div class="card-top"><div class="badge badge-amber">CB</div><div><div class="card-name">Codebeamer ALM</div><div class="card-vendor">PTC (Intland)</div></div></div>
+    <div class="pill-row"><span class="pill pill-amber">ISO 26262</span><span class="pill pill-amber">DO-178C</span></div>
+    <div class="card-desc">Compliance-focused ALM for automotive (ASPICE) and aviation. AI-assisted requirement decomposition. Integrates with Windchill PLM for traceability from requirements to CAD.</div>
+  </div>
+  <div class="card">
+    <div class="card-top"><div class="badge badge-amber">AT</div><div><div class="card-name">Accuris Thread</div><div class="card-vendor">Accuris</div></div></div>
+    <div class="pill-row"><span class="pill pill-blue">AI extract</span><span class="pill pill-blue">NLP</span></div>
+    <div class="card-desc">AI extracts requirements from standards documents with zero manual rework. NLP-based semantic tagging. Creates dynamic digital threads between requirements, models, and audits.</div>
+    <div class="ai-flag"><span class="ai-dot"></span>Auto extraction (2025)</div>
+  </div>
+  <div class="card">
+    <div class="card-top"><div class="badge badge-amber">VS</div><div><div class="card-name">Visure Requirements</div><div class="card-vendor">Visure Solutions</div></div></div>
+    <div class="pill-row"><span class="pill pill-amber">ReqIF</span><span class="pill pill-blue">AI assist</span></div>
+    <div class="card-desc">End-to-end ALM with AI-powered gap analysis, NL requirements extraction, and conflict detection. Strong regulatory compliance templates for aerospace, medical, rail.</div>
+  </div>
+</div>
+
+<div class="section-hdr">Workflow automation & simulation integration</div>
+<div class="grid">
+  <div class="card">
+    <div class="card-top"><div class="badge badge-coral">MC</div><div><div class="card-name">Ansys ModelCenter</div><div class="card-vendor">Ansys</div></div></div>
+    <div class="pill-row"><span class="pill pill-coral">MDAO</span><span class="pill pill-coral">Trade study</span></div>
+    <div class="card-desc">Vendor-neutral workflow automation connecting MATLAB, Nastran, Fluent, STK, Creo and more into MBSE pipelines. 2025: SysML v2 expression evaluation + Ansys GPT copilot.</div>
+    <div class="ai-flag"><span class="ai-dot"></span>Engineering Copilot (2025)</div>
+  </div>
+  <div class="card">
+    <div class="card-top"><div class="badge badge-coral">TC</div><div><div class="card-name">Siemens Teamcenter</div><div class="card-vendor">Siemens</div></div></div>
+    <div class="pill-row"><span class="pill pill-gray">PLM</span><span class="pill pill-coral">BOM</span></div>
+    <div class="card-desc">Enterprise PLM with MBSE integration via Polarion and Cameo. Ontology-based engineering and AI-assisted change-impact in Xcelerator portfolio. Used on Airbus MBSE programmes.</div>
+  </div>
+  <div class="card">
+    <div class="card-top"><div class="badge badge-coral">WC</div><div><div class="card-name">PTC Windchill</div><div class="card-vendor">PTC</div></div></div>
+    <div class="pill-row"><span class="pill pill-gray">PLM</span><span class="pill pill-coral">Digital thread</span></div>
+    <div class="card-desc">End-to-end digital thread PLM; DoD IL5 cloud certified. Pairs with Codebeamer (requirements) and Creo (CAD). AI-powered change management and FRACAS quality tracking.</div>
+  </div>
+  <div class="card">
+    <div class="card-top"><div class="badge badge-coral">MS</div><div><div class="card-name">MATLAB / Simulink</div><div class="card-vendor">MathWorks</div></div></div>
+    <div class="pill-row"><span class="pill pill-coral">Simulation</span><span class="pill pill-coral">V&V</span></div>
+    <div class="card-desc">Core physical simulation engine for MBSE. AI-assisted test generation, auto-code generation, and ML model integration via Deep Learning Toolbox. Used in Airbus ISAMI framework.</div>
+  </div>
+  <div class="card">
+    <div class="card-top"><div class="badge badge-coral">MI</div><div><div class="card-name">Ansys Minerva SPDM</div><div class="card-vendor">Ansys</div></div></div>
+    <div class="pill-row"><span class="pill pill-coral">Data mgmt</span><span class="pill pill-gray">Version ctrl</span></div>
+    <div class="card-desc">Simulation process & data management; native integration with ModelCenter and STK. Builds versioned digital thread across simulation workflows. 2025 R2 released.</div>
+  </div>
+  <div class="card">
+    <div class="card-top"><div class="badge badge-coral">CL</div><div><div class="card-name">CoLab AI for MBSE</div><div class="card-vendor">CoLab Software</div></div></div>
+    <div class="pill-row"><span class="pill pill-blue">Agent-driven</span><span class="pill pill-coral">V&V</span></div>
+    <div class="card-desc">AI agents observe evolving engineering artefacts (DOORS, Cameo, ANSYS) and automatically maintain traceability links; triggers validation loops when designs change.</div>
+    <div class="ai-flag"><span class="ai-dot"></span>Agentic V&V (2025)</div>
+  </div>
+</div>
+
+<div class="section-hdr">AI-augmented specialised tools</div>
+<div class="grid">
+  <div class="card">
+    <div class="card-top"><div class="badge badge-green">EW</div><div><div class="card-name">Engineering Workbench Pro</div><div class="card-vendor">Accuris</div></div></div>
+    <div class="pill-row"><span class="pill pill-green">Standards AI</span><span class="pill pill-green">Compliance</span></div>
+    <div class="card-desc">AI-powered standards knowledge management; semantic search across regulatory docs, auto-alert on standard revisions, direct injection of standards content into MBSE models.</div>
+  </div>
+  <div class="card">
+    <div class="card-top"><div class="badge badge-green">AS</div><div><div class="card-name">Ansys SimAI</div><div class="card-vendor">Ansys</div></div></div>
+    <div class="pill-row"><span class="pill pill-blue">Gen AI</span><span class="pill pill-green">CFD/FEA surr.</span></div>
+    <div class="card-desc">Cloud-based generative AI surrogate model platform. Assesses new design performance in minutes using prior simulation data — enabling rapid trade studies at fraction of HPC cost.</div>
+    <div class="ai-flag"><span class="ai-dot"></span>Generative surrogate</div>
+  </div>
+  <div class="card">
+    <div class="card-top"><div class="badge badge-green">WA</div><div><div class="card-name">MBSE Workshop Assistant</div><div class="card-vendor">Fraunhofer / Research</div></div></div>
+    <div class="pill-row"><span class="pill pill-green">CV</span><span class="pill pill-gray">Whiteboard</span></div>
+    <div class="card-desc">Computer-vision tool converts hand-drawn architecture sketches on digital whiteboards into formal SysML models — eliminating the manual formalisation step in workshops.</div>
+    <div class="ai-flag"><span class="ai-dot"></span>Vision-to-SysML</div>
+  </div>
+  <div class="card">
+    <div class="card-top"><div class="badge badge-green">MB</div><div><div class="card-name">MBSE Copilot (Cameo plug-in)</div><div class="card-vendor">Research / community</div></div></div>
+    <div class="pill-row"><span class="pill pill-blue">GPT-4o</span><span class="pill pill-blue">o1/o3</span></div>
+    <div class="card-desc">GPT-4o for model creation/modification tasks; GPT-o1/o3 for model assessment tasks. Human-in-the-loop: complex tasks segmented into homogeneous element batches. Demo: 2025.</div>
+    <div class="ai-flag"><span class="ai-dot"></span>Multi-model copilot</div>
+  </div>
+  <div class="card">
+    <div class="card-top"><div class="badge badge-green">IQ</div><div><div class="card-name">iQUAVIS</div><div class="card-vendor">Two Pillars / Japan</div></div></div>
+    <div class="pill-row"><span class="pill pill-gray">Lean MBSE</span><span class="pill pill-green">Mech. eng.</span></div>
+    <div class="card-desc">Lightweight MBSE platform (non-SysML) for mechanical and plant engineering. Focus on function-tree modelling and parameter linkage without full SysML overhead.</div>
+  </div>
+  <div class="card">
+    <div class="card-top"><div class="badge badge-pink">SA</div><div><div class="card-name">Ansys STK</div><div class="card-vendor">Ansys</div></div></div>
+    <div class="pill-row"><span class="pill pill-pink">Space/mission</span><span class="pill pill-coral">MBSE link</span></div>
+    <div class="card-desc">Mission-level digital engineering (orbits, sensors, comms). Native ModelCenter integration for MBSE-linked mission trade studies. Used on FCAS-class defence mission analysis.</div>
+  </div>
+</div>
+
+<div class="legend">
+  <span class="leg-item"><span class="leg-sq" style="background:#534AB7"></span>MBSE modelling</span>
+  <span class="leg-item"><span class="leg-sq" style="background:#854F0B"></span>Requirements mgmt</span>
+  <span class="leg-item"><span class="leg-sq" style="background:#993C1D"></span>Workflow / PLM</span>
+  <span class="leg-item"><span class="leg-sq" style="background:#3B6D11"></span>Specialised / AI-native</span>
+  <span class="leg-item"><span class="ai-dot"></span><span style="margin-left:3px;font-size:11px;color:var(--color-text-secondary)">= significant AI capability added 2024–25</span></span>
+</div>
+
+</div>

@@ -1,0 +1,13 @@
+req_id,text,base_failure_prob
+REQ-PWR-01,The electrical power subsystem shall deliver 11.2 kW continuous power to the service module bus at 120 V DC.,0.05
+REQ-PWR-02,The solar array shall provide adequate power margin during eclipse transitions.,0.10
+REQ-BAT-01,The battery pack mass shall not exceed 240 kg including harness and enclosure.,0.08
+REQ-THM-01,The thermal control system shall maintain avionics bay temperature between -10 C and +45 C during all mission phases.,0.06
+REQ-THM-02,The radiator design should be efficient and flexible where feasible.,0.15
+REQ-COM-01,The communication subsystem shall support a downlink data rate of at least 2 Mbps at 1.5 AU range.,0.07
+REQ-ECU-01,The engine control unit shall verify torque calibration data integrity before every start sequence and shall inhibit start on checksum failure.,0.04
+REQ-ECU-02,Ground support software shall not overwrite ECU calibration parameters without operator confirmation and version cross-check.,0.05
+REQ-IFC-01,The propulsion-avionics interface shall exchange status frames at 10 Hz over the redundant MIL-STD-1553 bus.,0.05
+REQ-IFC-02,Interface boundary definitions shall be reviewed when any connected subsystem model changes version.,0.09
+REQ-NAV-01,The navigation system shall determine spacecraft attitude within 0.05 degrees during cruise phase.,0.06
+REQ-SAF-01,The system should handle anomalies appropriately if possible.,0.20
